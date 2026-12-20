@@ -1,0 +1,14 @@
+# Node.js dependencies and outputs
+node_modules/
+dist/
+coverage/
+*.log
+
+# Local environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
