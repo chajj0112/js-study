@@ -9,6 +9,13 @@ coverage/
 .env.*
 !.env.example
 
+# Local lesson recordings
+/recordings/
+/lessons/**/*.mp4
+
+# Local Obsidian settings
+/.obsidian/
+
 # Operating system files
 .DS_Store
 Thumbs.db
