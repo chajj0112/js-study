@@ -13,6 +13,9 @@ coverage/
 /recordings/
 /lessons/**/*.mp4
 
+# Local original files
+*-original.*
+
 # Local Obsidian settings
 /.obsidian/
 
